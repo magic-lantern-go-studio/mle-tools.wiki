@@ -6,4 +6,4 @@ Additional Magic Lantern Studio Organization documentation can be found on the [
 
 The following wiki documentation for the Go platform is available:
 
-* [Go Developer Home Page](https://github.com/magic-lantern-go-studio/core-runtime/wiki/Go-Developer-Home-Page)
+* [Go Developer Home Page](https://github.com/magic-lantern-go-studio/mle-documentation/wiki/Go-Developer-Home-Page)
